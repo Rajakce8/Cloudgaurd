@@ -1,0 +1,107 @@
+[
+    {
+        "bucket": "2025immi",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "2025taxes",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "3tierwebapptfstatelock",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "aiarchitecturedesignworksample",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "ansibledip",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "awsbackuptrailtest",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "awscodepipeline-demobucket-example-20190322",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "cf-templates-1fu4n26feu473-us-east-2",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "codepipeline-us-east-1-957713764858",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "config-bucket-974871081604",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "elasticbeanstalk-us-east-1-974871081604",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "fitbod2025",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "hydireciepts",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "jiq",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "medicalrana",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "mythical-mysfits101",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "nikira",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "nishadaloandocs",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "passportra2020",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "rajadeloittedocs",
+        "public": false,
+        "risk": "LOW"
+    },
+    {
+        "bucket": "testbuild2xy",
+        "public": false,
+        "risk": "LOW"
+    }
+]
