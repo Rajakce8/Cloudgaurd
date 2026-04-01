@@ -1,0 +1,16 @@
+[
+    {
+        "name": "web-01",
+        "status": "running",
+        "type": "t3.micro"
+    },
+    {
+        "name": "web-02",
+        "status": "stopped",
+        "type": "t3.micro"
+    },
+    {
+        "name": "db-01",
+        "status": "running"
+    }
+]

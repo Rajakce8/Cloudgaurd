@@ -1,0 +1,17 @@
+[
+    {
+        "username": "admin",
+        "mfa_enabled": false,
+        "risk": "High"
+    },
+    {
+        "username": "raja.kothapalli",
+        "mfa_enabled": false,
+        "risk": "High"
+    },
+    {
+        "username": "Rajlogrocket",
+        "mfa_enabled": false,
+        "risk": "High"
+    }
+]

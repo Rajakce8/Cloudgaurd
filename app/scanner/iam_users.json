@@ -1,0 +1,24 @@
+[
+    {
+        "Path": "/",
+        "UserName": "admin",
+        "UserId": "AIDA6F6WYGKCL6OI4O3HY",
+        "Arn": "arn:aws:iam::974871081604:user/admin",
+        "CreateDate": "2021-03-11 21:26:27+00:00",
+        "PasswordLastUsed": "2021-03-12 15:29:07+00:00"
+    },
+    {
+        "Path": "/",
+        "UserName": "raja.kothapalli",
+        "UserId": "AIDA6F6WYGKCA2LTZP2CP",
+        "Arn": "arn:aws:iam::974871081604:user/raja.kothapalli",
+        "CreateDate": "2024-06-19 20:27:30+00:00"
+    },
+    {
+        "Path": "/",
+        "UserName": "Rajlogrocket",
+        "UserId": "AIDA6F6WYGKCF7ZZNIYFZ",
+        "Arn": "arn:aws:iam::974871081604:user/Rajlogrocket",
+        "CreateDate": "2020-10-15 20:18:30+00:00"
+    }
+]
